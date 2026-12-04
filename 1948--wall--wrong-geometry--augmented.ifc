@@ -6687,5 +6687,8 @@ DATA;
 #11711=IFCQUANTITYCOUNT('Surface Genus','#11356',$,0);
 #11712=IFCELEMENTQUANTITY('3hWDov4p9DXw_0Tr1sUwh6',#11549,$,$,$,(#11707,#11708,#11709,#11710));
 #11713=IFCRELDEFINESBYPROPERTIES('3go$nTpsD2XebHSoWEHsdh',#11549,$,$,(#11369),#11712);
+#11714=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The Body is a SurfaceModel of several IfcFacetedBreps that share edges, so the welded mesh has edges on more than two faces by authoring; every kernel agrees.'),$);
+#11715=IFCPROPERTYSET('2adwQVdxb4Oum3suCYdNNU',#34,'IfcOpenShellAccepted',$,(#11714));
+#11716=IFCRELDEFINESBYPROPERTIES('1fxlYkzQb3w8uOAO0H_Vk4',#34,$,$,(#3281,#6910,#9996),#11715);
 ENDSEC;
 END-ISO-10303-21;

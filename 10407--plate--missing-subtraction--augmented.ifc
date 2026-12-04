@@ -126,5 +126,8 @@ DATA;
 #119=IFCELEMENTQUANTITY('2eApnUZ9r66eX5mOmY4evA',$,'Qto_PlateBaseQuantities',$,'BaseQuantities',(#121));
 #120=IFCRELDEFINESBYPROPERTIES('0f6NxYgxf2HegvaU5e5Aya',$,$,$,(#85),#119);
 #121=IFCQUANTITYVOLUME('NetVolume',$,$,0.00030447079934123024,$);
+#122=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The hole is tangent to the end cut, so the correct solid is pinched along the line x = 45 and that edge is shared by four faces.'),$);
+#123=IFCPROPERTYSET('0fhqOgvTHCHA36kbd$Z7Ts',$,'IfcOpenShellAccepted',$,(#122));
+#124=IFCRELDEFINESBYPROPERTIES('0XUCuY6O13jeM9AdPKP93z',$,$,$,(#14,#48),#123);
 ENDSEC;
 END-ISO-10303-21;
