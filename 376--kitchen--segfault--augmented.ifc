@@ -52880,5 +52880,8 @@ DATA;
 #52873=IFCQUANTITYCOUNT('Surface Genus','#51615',$,0);
 #52874=IFCELEMENTQUANTITY('0u7nJkmGvFleFdmrOkmxxE',#52504,$,$,$,(#52505,#52506,#52507));
 #52875=IFCRELDEFINESBYPROPERTIES('1OHcI1RuD4LB3q2YxCHasP',#52504,$,$,(#15),#52874);
+#52876=IFCPROPERTYSINGLEVALUE('FlippedEdges',$,IFCTEXT('The body is four IfcFaceBasedSurfaceModels whose connected face sets are inconsistently wound in the file itself: 2136 of the 27099 edges, in 40 of the face sets, are traversed in the same direction by both of their faces. The kernel passes the file''s face orientation through unchanged. The surface models are open by nature and carry no volume.'),$);
+#52877=IFCPROPERTYSET('0_dh3tbFb6bueOd7ar$xfi',#1,'IfcOpenShellAccepted',$,(#52876));
+#52878=IFCRELDEFINESBYPROPERTIES('126O$031T3welN9I_srOnm',#1,$,$,(#15),#52877);
 ENDSEC;
 END-ISO-10303-21;
