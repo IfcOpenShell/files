@@ -4979,5 +4979,8 @@ DATA;
 #4972=IFCQUANTITYCOUNT('Surface Genus','#4545',$,0);
 #4973=IFCELEMENTQUANTITY('2t3hSZ8Y506804zjtqPsut',#4772,$,$,$,(#4968,#4969,#4970,#4971));
 #4974=IFCRELDEFINESBYPROPERTIES('2zsDYOFTTD3OBRiZQsvSBc',#4772,$,$,(#4542),#4973);
+#4975=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The opening body is a chain of 16 to 18 closed IfcFacetedBrep boxes, Revit''s export of an eave sweep; adjacent boxes butt against each other face to face, so the welded mesh has four triangles on the shared edges. Each box is closed. In #59, #1350, #2414 and #2962 the boxes also overlap at the corners of the chain by about 4 % of the volume; the authored volume is the sum of the boxes.'),$);
+#4976=IFCPROPERTYSET('2aXaafjqHE3uCcrhFoYngh',#1,'IfcOpenShellAccepted',$,(#4975));
+#4977=IFCRELDEFINESBYPROPERTIES('2422j2EUH6vx1Xp1P3NRgT',#1,$,$,(#59,#807,#1350,#1898,#2414,#2962,#3510,#4026),#4976);
 ENDSEC;
 END-ISO-10303-21;
