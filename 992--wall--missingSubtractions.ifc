@@ -184,5 +184,8 @@ DATA;
 #934173=IFCRELVOIDSELEMENT('3ugzKihXjAxA4bxDksL$9D',#1,$,$,#1157,#164402);
 #934174=IFCRELVOIDSELEMENT('1BN5m9odX76x6vg0BRiXJs',#1,$,$,#1157,#164403);
 #934175=IFCRELVOIDSELEMENT('3DQOuOwS1ASOZ_Ck_5r9Cw',#1,$,$,#1157,#164404);
+#934176=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('Openings tangent to the wall faces leave the correct result pinched along an edge shared by four faces. The ten openings are now subtracted (14.225 m3, OpenCASCADE and CGAL agree); the kernel accepts the pinched solid under its sector rule (c095d57344).'),$);
+#934177=IFCPROPERTYSET('1EeC9K$6P7Bx_9ly_qhXo9',#1,'IfcOpenShellAccepted',$,(#934176));
+#934178=IFCRELDEFINESBYPROPERTIES('3M0mBGeTP3seS6D_ilf8MM',#1,$,$,(#1157),#934177);
 ENDSEC;
 END-ISO-10303-21;

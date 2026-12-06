@@ -153,6 +153,9 @@ DATA;
 #5952242= IFCCARTESIANPOINT((14283.5418908694,7157.86064934377,8.30917111116489E-8));
 #5952244= IFCAXIS2PLACEMENT3D(#5952242,$,$);
 #5952245= IFCLOCALPLACEMENT($,#5952244);
+#5952246=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('An opening is tangent to a face of the wall, so the correct result is pinched along one edge shared by four faces. OpenCASCADE and CGAL agree on the volume (4.538 m3); the kernel accepts the pinched solid under its sector rule (c095d57344).'),$);
+#5952247=IFCPROPERTYSET('16CB7jnzXFev5dGC9ox1CB',#41,'IfcOpenShellAccepted',$,(#5952246));
+#5952248=IFCRELDEFINESBYPROPERTIES('26phaT8SfFMR93vGII_WPh',#41,$,$,(#1276925),#5952247);
 ENDSEC;
 
 END-ISO-10303-21;
