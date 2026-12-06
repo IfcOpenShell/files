@@ -18843,5 +18843,8 @@ DATA;
 #18836=IFCQUANTITYCOUNT('Surface Genus','#18387',$,0);
 #18837=IFCELEMENTQUANTITY('3bCDFyPqz0pBSqxXw2rUxk',#18612,$,$,$,(#18832,#18833,#18834,#18835));
 #18838=IFCRELDEFINESBYPROPERTIES('1m3EgtfmD4B858p37fsB9h',#18612,$,$,(#18384),#18837);
+#18839=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('Each fastener is two closed IfcFacetedBreps, a hex head and a shank, whose 24-sided shank cylinder ends exactly on the underside of the head, so the welded mesh has four triangles on that ring of edges. Every shell is closed, none overlaps another after the bolt holes are subtracted, and the volume is the sum of the shells.'),$);
+#18840=IFCPROPERTYSET('0rRIzpT6z8xw0OKIikxafY',#1,'IfcOpenShellAccepted',$,(#18839));
+#18841=IFCRELDEFINESBYPROPERTIES('2U2zQIzkD5EuYgM0b8xSDq',#1,$,$,(#15),#18840);
 ENDSEC;
 END-ISO-10303-21;
