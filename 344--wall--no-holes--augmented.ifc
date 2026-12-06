@@ -1023,5 +1023,8 @@ DATA;
 #1016=IFCQUANTITYCOUNT('Surface Genus','#482',$,0);
 #1017=IFCELEMENTQUANTITY('2Kodmkp5H6Q8a29BgS_io1',#782,$,$,$,(#1012,#1013,#1014,#1015));
 #1018=IFCRELDEFINESBYPROPERTIES('2ojc7j2KD5q8xIv_dBUKDe',#782,$,$,(#479),#1017);
+#1019=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The opening body is six closed IfcFacetedBrep boxes; three pairs butt against each other face to face with coincident corners, so the welded mesh has four triangles on those twelve edges. Each box is closed and none overlaps another; the volume is the sum of the boxes.'),$);
+#1020=IFCPROPERTYSET('3UT8$Yvj93PvebE4KfcjZi',#1,'IfcOpenShellAccepted',$,(#1019));
+#1021=IFCRELDEFINESBYPROPERTIES('37yClBvy16VA22ULWzsaj6',#1,$,$,(#68),#1020);
 ENDSEC;
 END-ISO-10303-21;
