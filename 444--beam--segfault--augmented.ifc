@@ -9578,5 +9578,8 @@ DATA;
 #9571=IFCQUANTITYCOUNT('Surface Genus','#7528',$,0);
 #9572=IFCELEMENTQUANTITY('3ZgMeVt7j1uhB76tERfKdX',#7655,$,$,$,(#9567,#9568,#9569,#9570));
 #9573=IFCRELDEFINESBYPROPERTIES('0cl2xmVrn9yvp3s_D6k7pS',#7655,$,$,(#7524),#9572);
+#9574=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The opening is three or eight closed box breps that touch along faces and edges in one representation; the volume is their sum and matches the authored value.'),$);
+#9575=IFCPROPERTYSET('36OQfO4kz6ruWyLeoM2D4k',#1,'IfcOpenShellAccepted',$,(#9574));
+#9576=IFCRELDEFINESBYPROPERTIES('0XjnIXWx90KPeK6LhTc2T_',#1,$,$,(#180,#490,#768,#1079,#1323,#1477,#1886,#2284,#2373,#2507,#2752,#3109,#3334,#3527,#3689,#3865,#4125,#4575,#5020,#5248,#5520,#5584,#5875,#6060,#6236,#6412,#6769,#7074,#7348),#9575);
 ENDSEC;
 END-ISO-10303-21;
