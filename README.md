@@ -29,6 +29,9 @@ The set may also sit in a type object's `HasPropertySets`, in which case it cove
 ### `--accept-errors.ifc`
 Files that are expected to log errors in `IfcConvert` are suffixed with `--accept-errors`. This is useful to state that there are known irregularities in a file, but that it still should be tested for segfaults. Examples are files that error in other viewers, or when other viewers don't agree on the geometry.
 
+### `--reorient-shells.ifc`
+Files whose face sets are schema-legal but inconsistently wound are suffixed with `--reorient-shells`. `IfcFaceBasedSurfaceModel` and `IfcShellBasedSurfaceModel` sit on `IfcConnectedFaceSet`, which, unlike `IfcClosedShell`, does not require its faces to be consistently oriented, so an authoring tool may write a closed wall body whose neighbouring faces disagree on orientation. IfcOpenShell passes such loops through by default; converted with `--orient-shells` (the `reorient-shells` setting) it sews and orients them. A check that runs these files does so with that setting on, and the file is expected to come out closed with the right volume.
+
 ### `.ifc_`
 Files that are prone to timeout have the file extension `.ifc_` to be able to easily exclude them from general regression testing.
 
