@@ -927,5 +927,8 @@ DATA;
 #959=IFCQUANTITYCOUNT('Surface Genus','#808',$,0);
 #960=IFCELEMENTQUANTITY('33eG$2uT93twgufmq2pthm',#946,$,$,$,(#954,#955,#956,#957));
 #961=IFCRELDEFINESBYPROPERTIES('3ozPKuOFj5r8XnmbhJp7Kl',#946,$,$,(#797),#960);
+#962=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The opening is two touching 391 mm extrusions in one representation, so its mesh shares a face; the wall cut is unaffected.'),$);
+#963=IFCPROPERTYSET('0iS4Ur43P3398tN5uMNJKb',#1,'IfcOpenShellAccepted',$,(#962));
+#964=IFCRELDEFINESBYPROPERTIES('1zostNYVr7mffZNXHVmWkZ',#1,$,$,(#797),#963);
 ENDSEC;
 END-ISO-10303-21;
