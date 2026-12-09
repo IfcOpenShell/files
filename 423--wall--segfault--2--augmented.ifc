@@ -331,5 +331,8 @@ DATA;
 #4180891=IFCQUANTITYCOUNT('Surface Genus','#4180860',$,0);
 #4180892=IFCELEMENTQUANTITY('2vyz8UO$TFVx9HnyMudMRq',#4180878,$,$,$,(#4180887,#4180888,#4180889,#4180890));
 #4180893=IFCRELDEFINESBYPROPERTIES('0rJE6$QRr8geR0WOE1tM3m',#4180878,$,$,(#4180870),#4180892);
+#4180894=IFCPROPERTYSINGLEVALUE('VolumeMismatch',$,IFCTEXT('The wall is the 0.6 to 5 mm lining left of a 5 mm arch band around an arched opening. Its inner surface is the concave cut cylinder, whose chords at the default 0.001 linear deflection add 2.1 % to the mesh volume (0.1 % at 1e-5); the BRep volume is 0.0029955 against the exact 0.0029965.'),$);
+#4180895=IFCPROPERTYSET('0Mxa8NY_X2HhLSZJrLTfNA',#41,'IfcOpenShellAccepted',$,(#4180894));
+#4180896=IFCRELDEFINESBYPROPERTIES('1rdxmFZfDDP9H$bGPf4nTU',#41,$,$,(#920334),#4180895);
 ENDSEC;
 END-ISO-10303-21;
