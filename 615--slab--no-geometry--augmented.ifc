@@ -248,5 +248,8 @@ DATA;
 #134463=IFCQUANTITYCOUNT('Surface Genus','#1772',$,0);
 #134464=IFCELEMENTQUANTITY('0AX84AdP95YfijadWnl5YD',#134458,$,$,$,(#134459,#134460,#134461,#134462));
 #134465=IFCRELDEFINESBYPROPERTIES('3A1LQnGGzBaBrUsU5rZhBF',#134458,$,$,(#1780),#134464);
+#134466=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The slab''s boolean result is one closed solid pinched along a single edge where two parts of it meet, which the kernel''s sector rule accepts; its volume is unchanged by the pinch. The glued sliver solids of the same cut are removed with eliminate-slivers.'),$);
+#134467=IFCPROPERTYSET('21UbmoBCP3AfAqZ5ze9AEV',#41,'IfcOpenShellAccepted',$,(#134466));
+#134468=IFCRELDEFINESBYPROPERTIES('0gfK1EWznEm8YEGQ9mrD6L',#41,$,$,(#1780),#134467);
 ENDSEC;
 END-ISO-10303-21;
