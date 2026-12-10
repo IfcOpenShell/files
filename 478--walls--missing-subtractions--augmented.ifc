@@ -13903,5 +13903,8 @@ DATA;
 #13937=IFCQUANTITYCOUNT('Surface Genus','#9808',$,0);
 #13938=IFCELEMENTQUANTITY('2xxkZT4bf4K9m8kRWcF3Et',#13709,$,$,$,(#13929,#13930,#13931,#13932));
 #13939=IFCRELDEFINESBYPROPERTIES('05AZGNzHH2xA7eREANIY$7',#13709,$,$,(#2192),#13938);
+#13940=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The fixture openings are groups of closed IfcFacetedBreps whose round posts are tangent to flat faces of the same fixture body; a cylinder tangent to a plane meets it along a line, so four triangles share that edge, and the wall cavities copy the seams. Every wall''s volume equals its authored value; the solids are closed, sections and point-in-solid tests are unaffected by a line contact.'),$);
+#13941=IFCPROPERTYSET('0PhUnGSBnDAhnt16rYmTwl',#1,'IfcOpenShellAccepted',$,(#13940));
+#13942=IFCRELDEFINESBYPROPERTIES('3I2LIDVAbEkQLe8gNvkHKk',#1,$,$,(#10,#28,#29,#48,#2195),#13941);
 ENDSEC;
 END-ISO-10303-21;
