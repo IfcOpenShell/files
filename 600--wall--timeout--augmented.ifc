@@ -4819,5 +4819,8 @@ DATA;
 #7327215=IFCQUANTITYCOUNT('Surface Genus','#7327165',$,0);
 #7327216=IFCELEMENTQUANTITY('0nKkbhXXHDPu86NPWXS45x',#7327182,$,$,$,(#7327211,#7327212,#7327213,#7327214));
 #7327217=IFCRELDEFINESBYPROPERTIES('1nvbII5lj6luse_I3e4i_Q',#7327182,$,$,(#7327174),#7327216);
+#7327218=IFCPROPERTYSINGLEVALUE('MissingSubtraction',$,IFCTEXT('The IfcFacetedBrep already carries the two window holes; the IfcOpeningElements lie entirely inside them (0 of 60000 sampled points of either opening fall in the body), so subtracting them changes nothing. Authored volume 2.862357 m3 is the brep with its 296 duplicate faces removed.'),$);
+#7327219=IFCPROPERTYSET('0qw9JQ5ED0munAaYU1_lle',#41,'IfcOpenShellAccepted',$,(#7327218));
+#7327220=IFCRELDEFINESBYPROPERTIES('1jBrDNmijFnvhNHsXv3B1G',#41,$,$,(#150287),#7327219);
 ENDSEC;
 END-ISO-10303-21;
