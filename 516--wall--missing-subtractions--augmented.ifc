@@ -915,5 +915,8 @@ DATA;
 #3454004=IFCQUANTITYCOUNT('Surface Genus','#3453716',$,0);
 #3454005=IFCELEMENTQUANTITY('0nM0WYlZrDjgQb_mC5UnRk',#3453733,$,$,$,(#3454000,#3454001,#3454002,#3454003));
 #3454006=IFCRELDEFINESBYPROPERTIES('03v$I3iTPCyvavXytRpVyB',#3453733,$,$,(#3453725),#3454005);
+#3454007=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The coping of this wall slopes across its thickness and meets the heads of the seven V05 windows at z = 11.62 m exactly where the authored half-space clip leaves the front 116 mm strip unclipped, so the knife edges are in the authored geometry. Volume and surface area equal the authored values, horizontal sections through and beside the knife-edge level are closed and match the mesh, and point classification agrees with the body minus its openings.'),$);
+#3454008=IFCPROPERTYSET('0Pm3rclOv4wR1USLNY2kHx',#41,'IfcOpenShellAccepted',$,(#3454007));
+#3454009=IFCRELDEFINESBYPROPERTIES('3w8Wfax_H86hrYpZeS$sgh',#41,$,$,(#58882),#3454008);
 ENDSEC;
 END-ISO-10303-21;
