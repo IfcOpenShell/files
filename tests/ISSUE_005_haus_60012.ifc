@@ -1015,5 +1015,8 @@ DATA;
 #1053=IFCRELAGGREGATES('1eRWV6HzPBtRyN5JCPj77f',#6,$,$,#858,(#835));
 #1054=IFCRELAGGREGATES('13h70s9LrAiflluJQORamR',#6,$,$,#1018,(#858));
 #1055=IFCRELAGGREGATES('2o2VfHDq18iRQjog0cqDrR',#6,$,$,#52,(#1018));
+#1056=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The opening is two closed extrusions sharing a face (ArchiCAD compound opening) and the site terrain is four closed boxes sharing faces; volumes add.'),$);
+#1057=IFCPROPERTYSET('2HDBO8K0T3Fv7jfTM3N47t',$,'IfcOpenShellAccepted',$,(#1056));
+#1058=IFCRELDEFINESBYPROPERTIES('0F0GbutxzDYx7mGQ64AubO',$,$,$,(#540,#1018),#1057);
 ENDSEC;
 END-ISO-10303-21;
