@@ -38209,5 +38209,8 @@ DATA;
 #38223=IFCQUANTITYCOUNT('Surface Genus','#38063',$,0);
 #38224=IFCELEMENTQUANTITY('0HlNBtbLP5I8_cq5_n$7Lv',#38204,$,$,$,(#38219,#38220,#38221,#38222));
 #38225=IFCRELDEFINESBYPROPERTIES('07SbQVjcb2shBtk$$HNs2Z',#38204,$,$,(#38056),#38224);
+#38226=IFCPROPERTYSINGLEVALUE('MissingSubtraction',$,IFCTEXT('The wall body is an IfcFacetedBrep that already contains the two window holes (closed, 10 774 faces); the two IfcOpeningElements lie entirely inside those holes, so subtracting them leaves the volume unchanged.'),$);
+#38227=IFCPROPERTYSET('3jIdRw3QT7MfFCFyu8eOsz',#1,'IfcOpenShellAccepted',$,(#38226));
+#38228=IFCRELDEFINESBYPROPERTIES('1haa4kGDP8gOyPxrDoHI1W',#1,$,$,(#26),#38227);
 ENDSEC;
 END-ISO-10303-21;
