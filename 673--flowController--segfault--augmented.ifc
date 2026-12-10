@@ -226995,5 +226995,8 @@ DATA;
 #1131937=IFCQUANTITYCOUNT('Surface Genus','#670452',$,0);
 #1131938=IFCELEMENTQUANTITY('3$h$3hiB567hIiiYqxWf2d',#1130718,$,$,$,(#1130719,#1130720,#1130721));
 #1131939=IFCRELDEFINESBYPROPERTIES('1YctTfwxL31vJqDGYUOdnr',#1130718,$,$,(#670470),#1131938);
+#1131940=IFCPROPERTYSINGLEVALUE('FlippedEdges',$,IFCTEXT('The body is an IfcFaceBasedSurfaceModel of 370 IfcConnectedFaceSets forming 1538 separate open patches (105423 boundary edges). Neighbouring patches are wound against each other in the file; the schema permits this for face sets and no shell can be oriented because none closes. The authored area (2019) is matched to 0.23 %; there is no volume to compare.'),$);
+#1131941=IFCPROPERTYSET('3MUerA5P13Hhtg5Y74pgHd',#41,'IfcOpenShellAccepted',$,(#1131940));
+#1131942=IFCRELDEFINESBYPROPERTIES('2cbNS8BJf47wfDe98dm434',#41,$,$,(#670470),#1131941);
 ENDSEC;
 END-ISO-10303-21;
