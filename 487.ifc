@@ -4787,6 +4787,9 @@ DATA;
 #8718= IFCPROPERTYSINGLEVALUE('Renovation Status',$,IFCLABEL('Existing'),$);
 #8719= IFCPROPERTYSET('0_fjGlDzo5XI7QGnvKwry4',#12,'AC_Pset_RenovationAndPhasing',$,(#8718));
 #8721= IFCRELDEFINESBYPROPERTIES('1HlMvMFwzgDNOlXL3bTgfW',#12,$,$,(#8667),#8719);
+#8722=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('The four windows and the door are ArchiCAD library parts authored as SurfaceModels: 16 to 19 closed brep parts butting against each other plus five open glass panes per filling. Every part is manifold on its own; the shared edges and the open panes are the file''s own authoring, and the fillings carry no quantities.'),$);
+#8723=IFCPROPERTYSET('32nNAJ4NX59wlDpcV_8FJx',#12,'IfcOpenShellAccepted',$,(#8722));
+#8724=IFCRELDEFINESBYPROPERTIES('1EEr7RE554iQnqS7XOQgao',#12,$,$,(#1864,#3874,#5262,#7004,#8667),#8723);
 ENDSEC;
 
 END-ISO-10303-21;
