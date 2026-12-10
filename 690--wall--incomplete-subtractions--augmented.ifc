@@ -195,5 +195,8 @@ DATA;
 #1245628=IFCQUANTITYCOUNT('Surface Genus','#1245586',$,0);
 #1245629=IFCELEMENTQUANTITY('3NGHnnDjDFCeM82DcsDek1',#1245600,$,$,$,(#1245624,#1245625,#1245626,#1245627));
 #1245630=IFCRELDEFINESBYPROPERTIES('1KTE$fgUn08uNNMIQ05DwA',#1245600,$,$,(#1245592),#1245629);
+#1245631=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('ArchiCAD 21 writes each window opening as two IfcExtrudedAreaSolid boxes, one per side of the plane y = -54 mm, which meet face to face; the shared rectangle''s four edges carry four triangles. The volumes equal the authored values and the wall subtracts to its authored 17.082402 m3.'),$);
+#1245632=IFCPROPERTYSET('1_JhIRiFjFbvS4t6Pory3m',#32,'IfcOpenShellAccepted',$,(#1245631));
+#1245633=IFCRELDEFINESBYPROPERTIES('38rmXOXsPDsQSRBHqP6DaP',#32,$,$,(#1245320,#1245381),#1245632);
 ENDSEC;
 END-ISO-10303-21;
