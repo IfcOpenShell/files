@@ -390,6 +390,9 @@ DATA;
 #853= IFCPRESENTATIONLAYERASSIGNMENT('A-DOOR-____-OTLN',$,(#708),$);
 #856= IFCPRESENTATIONLAYERASSIGNMENT('A-GLAZ-____-OTLN',$,(#749,#785,#821),$);
 #861= IFCPRESENTATIONLAYERASSIGNMENT('A-WALL-____-OTLN',$,(#159,#306),$);
+#862=IFCPROPERTYSINGLEVALUE('MissingSubtraction',$,IFCTEXT('The IfcPolygonalFaceSet body already contains the opening as a face with an inner loop; subtracting the IfcOpeningElement changes nothing.'),$);
+#863=IFCPROPERTYSET('11Q12nkXL8yunC7Uwhaizd',$,'IfcOpenShellAccepted',$,(#862));
+#864=IFCRELDEFINESBYPROPERTIES('1e52LLEIDDDB3eOG9gTZNg',$,$,$,(#315),#863);
 ENDSEC;
 
 END-ISO-10303-21;
