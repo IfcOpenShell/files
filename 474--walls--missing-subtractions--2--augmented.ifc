@@ -1491,5 +1491,8 @@ DATA;
 #1550=IFCQUANTITYCOUNT('Surface Genus','#954',$,1);
 #1551=IFCELEMENTQUANTITY('2abei25bf2w8Fw4xt2DJA6',#1437,$,$,$,(#1546,#1547,#1548,#1549));
 #1552=IFCRELDEFINESBYPROPERTIES('1Q88lQMBzF08rpntXzB4bD',#1437,$,$,(#951),#1551);
+#1553=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('Each opening is two stacked IfcRectangleProfileDef extrusions in one representation that share a face, so the welded mesh has edges on four triangles by authoring; both extrusions are closed and the volumes sum as authored.'),$);
+#1554=IFCPROPERTYSET('2J_vlLaiPCp8UXH_v20Qqo',#1,'IfcOpenShellAccepted',$,(#1553));
+#1555=IFCRELDEFINESBYPROPERTIES('04UKsSnrT14ABWS0_duWxm',#1,$,$,(#329,#480,#497,#510,#527,#544,#550,#556,#562,#568,#574,#591,#597,#603,#615,#632,#638,#655,#661,#667,#673,#679,#685,#939),#1554);
 ENDSEC;
 END-ISO-10303-21;
