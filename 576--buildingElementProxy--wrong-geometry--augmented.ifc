@@ -2408,5 +2408,8 @@ DATA;
 #1357440=IFCQUANTITYCOUNT('Surface Genus','#43542',$,0,$);
 #1357441=IFCELEMENTQUANTITY('32sYwx$nf5ZOXJ3XNNG2ms',#1357430,$,$,$,(#1357431,#1357432,#1357433));
 #1357442=IFCRELDEFINESBYPROPERTIES('1M2sePmdj5l8INx7Q$nReR',#1357430,$,$,(#205231),#1357441);
+#1357443=IFCPROPERTYSINGLEVALUE('FlippedEdges',$,IFCTEXT('The bowl IfcAdvancedBrep #42648 is authored with three planar faces (#41955, #42336, #42314) whose edge loops run against all their B-spline neighbours (10 of 48 edges), and its rational B-spline rim edges do not sew to the planes, so the shell comes out in three pieces with independent orientation. A volume cannot be defined for it; the elbow #43035 is handled in the kernel (PR #10500).'),$);
+#1357444=IFCPROPERTYSET('0g8dvNShX5mvNDkntnY_tN',$,'IfcOpenShellAccepted',$,(#1357443));
+#1357445=IFCRELDEFINESBYPROPERTIES('3VIOC2SB9DrAAPcdpGboL_',$,$,$,(#205231),#1357444);
 ENDSEC;
 END-ISO-10303-21;
