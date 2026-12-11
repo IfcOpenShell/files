@@ -9897,5 +9897,8 @@ DATA;
 #840073=IFCQUANTITYCOUNT('Surface Genus','#712917',$,0);
 #840074=IFCELEMENTQUANTITY('38ydP$ANn9SP_hdxSGy2Fr',#840008,$,$,$,(#840009,#840010,#840011,#840012));
 #840075=IFCRELDEFINESBYPROPERTIES('1KvzIQNir4KuVhW2m6ho_s',#840008,$,$,(#713023),#840074);
+#840076=IFCPROPERTYSINGLEVALUE('NonManifold',$,IFCTEXT('61 closed IfcFacetedBrep boxes in one representation. They do not only touch: the step boxes are modelled buried in the truss body, so the summed volume 37.912 m3 (authored, OCCT and CGAL agree) double-counts about 1.68 m3 against a union of 36.15 m3, and sections through the steps are open. Authoring overlap, not a kernel defect.'),$);
+#840077=IFCPROPERTYSET('2AAJMO4Hr92P1BBisNjoAU',#42,'IfcOpenShellAccepted',$,(#840076));
+#840078=IFCRELDEFINESBYPROPERTIES('3ZIaWts2v5SxI4JU5yKlch',#42,$,$,(#713023),#840077);
 ENDSEC;
 END-ISO-10303-21;
